@@ -1,0 +1,92 @@
+/* Comments, composer, thread list items */
+#comment-list-container {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-top: 16px;
+}
+
+.list-comment-container {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #eceef2;
+}
+
+.list-comment-container:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.list-comment-body {
+    margin: 6px 0 8px 0;
+    line-height: 1.45;
+    font-size: 0.92rem;
+}
+
+.list-comment-author {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.list-comment-date {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.list-comment-likes {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.comment-reply-button,
+.comment-edit-button,
+.comment-like-toggle {
+    padding: 4px 8px;
+    margin-right: 6px;
+    margin-top: 6px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    background: #f7f8fb;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#thread-comment-text {
+    margin-top: 16px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    font-family: inherit;
+}
+
+#thread-comment-submit {
+    margin-top: 10px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.list-thread-container {
+    border-radius: 6px;
+    background: var(--surface);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.list-thread-title {
+    font-weight: 700;
+    font-size: 0.92rem;
+}
+
+.list-thread-date,
+.list-thread-author,
+.list-thread-likes {
+    font-size: 0.8rem;
+    color: var(--muted);
+}

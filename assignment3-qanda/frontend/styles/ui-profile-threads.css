@@ -1,0 +1,60 @@
+/* Profile thread cards */
+.profile-threads-section {
+    margin-top: 8px;
+}
+
+.profile-threads-heading {
+    margin: 0 0 12px 0;
+    font-size: 1.1rem;
+}
+
+.profile-threads-loading,
+.profile-threads-empty {
+    margin: 0;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.profile-thread-container {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    background: #fff;
+}
+
+.profile-thread-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.profile-thread-content {
+    color: #333;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    max-height: 4.2em;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.profile-thread-stats {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px;
+    font-size: 0.88rem;
+    color: #555;
+}
+
+.profile-thread-stat-prefix,
+.profile-thread-stat-gap {
+    font-weight: 600;
+    color: #333;
+}
+
+.profile-thread-likes,
+.profile-thread-comments {
+    display: inline;
+    font-weight: 600;
+}

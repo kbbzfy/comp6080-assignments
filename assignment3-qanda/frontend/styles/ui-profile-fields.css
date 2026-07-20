@@ -1,0 +1,26 @@
+/* Profile update form fields */
+.profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.profile-field-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #444;
+}
+
+.profile-update-section input[type="text"],
+.profile-update-section input[type="password"],
+.profile-update-section input[type="file"] {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+}
+
+.profile-update-section #profile-update-submit {
+    margin-top: 8px;
+    padding: 8px 16px;
+}

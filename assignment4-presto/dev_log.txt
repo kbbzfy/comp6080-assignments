@@ -1,0 +1,114 @@
+Frontend Progress Report (Current Status)
+1) Overview
+The frontend has progressed from an initial scaffold to a functional MVP covering authentication, dashboard/presentation management, slide editing basics, and core slide element types.
+Most core requirements in Feature Sets 2.1, 2.2, and 2.3 (non-pair-only parts) are implemented and integrated with backend /store persistence.
+
+2) Completed Features
+Feature Set 2.1 — Login & Auth Flow
+Landing page with login/register entry routes.
+Login page with email/password form and Enter-key submit.
+Register page with name/email/password/confirm password and validation.
+Global error popup (non-alert) for frontend/backend errors.
+Logout flow on authorised screens.
+Auth state persistence (token in local storage).
+Protected routes for authorised pages.
+Status in progress.csv:
+
+2.1.1 YES
+2.1.2 YES
+2.1.3 YES
+2.1.4 YES
+2.1.5 YES
+Feature Set 2.2 — Dashboard & Slide Setup
+Dashboard route and page structure.
+“New presentation” modal (name/description/thumbnail URL).
+Presentation cards rendered in a responsive grid with 2:1 thumbnail area and slide count.
+Click presentation card to enter editor route.
+Editor controls:
+Back to dashboard
+Delete presentation with confirmation dialog
+Title editing modal and thumbnail editing modal.
+Slide creation and deletion logic.
+Slide navigation:
+Left/right UI arrows
+Keyboard left/right keys
+Disabled states at first/last slide
+Error handling for deleting the only slide.
+URL contains slide number and is used as editor state source.
+Status in progress.csv:
+
+2.2.1 YES
+2.2.2 YES
+2.2.3 YES
+2.2.4 YES
+2.2.5 YES
+2.2.6 YES
+2.2.7 YES
+Feature Set 2.3 — Elements on Slides
+Implemented element CRUD with persistence and editor interactions:
+
+Text elements (2.3.1)
+
+Add text modal with size, content, font size, color, and position.
+Render with soft border, top-left alignment, overflow scrolling.
+Double-click to edit.
+Right-click to delete.
+Image elements (2.3.2)
+
+Add image modal with size, URL/base64 source, alt text, and position.
+Supports local image upload -> base64 conversion.
+Render centered with contain scaling.
+Double-click to edit.
+Right-click to delete.
+Video elements (2.3.3)
+
+Add video modal with size, YouTube embed URL, autoplay flag, and position.
+Render via iframe.
+Double-click to edit.
+Right-click to delete.
+Code elements (2.3.4)
+
+Add code modal with size, code content, font size, and position.
+Syntax highlighting implemented.
+Automatic language detection for C / Python / JavaScript.
+Whitespace-preserving rendering.
+Double-click to edit.
+Right-click to delete.
+Status in progress.csv:
+
+2.3.1 YES
+2.3.2 YES
+2.3.3 YES
+2.3.4 YES
+Feature Set 2.4 (Partial)
+Preview route implemented and opens in a new tab.
+Preview supports slide arrows and keyboard navigation.
+URL updating implemented for both editor and preview (slide number in URL, refresh-safe behavior).
+Preview hides editor-style borders around elements.
+Status in progress.csv:
+
+2.4.4 YES
+2.4.5 YES
+3) Technical/Architecture Progress
+Added shared API client and auth/store API modules.
+Added typed presentation data models for slide element unions.
+Added global app shell and error snackbar system.
+Added backend contract documentation: frontend/API_CONTRACT.md.
+4) Quality Status
+TypeScript check passes: npm run tsc
+ESLint check passes: npm run lint
+Work has been committed and pushed in incremental commits to satisfy repository commit constraints.
+5) Remaining Work (Frontend)
+Current NO items in progress.csv:
+
+2.3.5 (pair-only movable elements)
+2.3.6 (pair-only resizable elements)
+2.4.1 Font adjustment
+2.4.2 Theme/background picker
+2.4.3 Slide control panel
+2.4.6 / 2.4.7 / 2.4.8 (pair-only advanced features)
+Also still pending for final submission readiness:
+
+UI tests and TESTING.md completion
+Deployment URL update (FE_DEPLOYED_URL)
+Final review updates for UIUX.md and A11Y.md

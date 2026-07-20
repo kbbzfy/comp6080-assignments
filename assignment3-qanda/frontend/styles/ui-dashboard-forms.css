@@ -1,0 +1,62 @@
+/* Create / edit thread panels */
+.panel-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.panel-heading {
+    margin: 0 0 6px 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.panel-hint {
+    margin: 0 0 16px 0;
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+.create-thread-panel .form-field textarea,
+#create-thread-body,
+#edit-thread-body {
+    width: 100%;
+    min-height: 160px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.form-checkbox-row {
+    margin: 12px 0 18px 0;
+}
+
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+#create-thread-submit,
+#edit-thread-submit {
+    padding: 10px 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+}
+
+.edit-thread-panel .form-field textarea {
+    min-height: 140px;
+}

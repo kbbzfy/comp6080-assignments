@@ -1,0 +1,58 @@
+/* Top bar: primary actions */
+.auth-actions button,
+.dashboard-toolbar button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+}
+
+#create-thread-button {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+#create-thread-button:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+#login-submit,
+#register-submit,
+#logout-button {
+    font-weight: 600;
+}
+
+#login-submit,
+#register-submit {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+}
+
+.btn-secondary {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+}
+
+#dashboard-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.dashboard-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}

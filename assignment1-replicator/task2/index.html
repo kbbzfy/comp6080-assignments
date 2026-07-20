@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 2 – Static Page</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-viewport">
+      <div class="page-scaled">
+        <div class="page">
+          <section class="hero">
+        <h1 class="hero-title">
+          Compare flight deals from 100s of<br />
+          sites<span class="dot">.</span>
+        </h1>
+
+        <div class="modes">
+          <button class="mode mode--active" type="button">
+            <span class="mode-icon"><img src="assets/flights.svg" alt="" /></span>
+            <span class="mode-label">Flights</span>
+          </button>
+          <button class="mode" type="button">
+            <span class="mode-icon"><img src="assets/stays.svg" alt="" /></span>
+            <span class="mode-label">Stays</span>
+          </button>
+          <button class="mode" type="button">
+            <span class="mode-icon"><img src="assets/cars.svg" alt="" /></span>
+            <span class="mode-label">Cars</span>
+          </button>
+          <button class="mode" type="button">
+            <span class="mode-icon"><img src="assets/deals.svg" alt="" /></span>
+            <span class="mode-label">Flight+Hotel</span>
+          </button>
+        </div>
+
+        <div class="trip-type">
+          <span class="trip-type__label">Return</span>
+          <img class="trip-type__chev" src="assets/chevron-down.svg" alt="" />
+        </div>
+
+        <div class="searchbar">
+          <div class="sb-field sb-field--from">
+            <div class="sb-chip">
+              <span>Sydney (SYD)</span>
+              <img class="sb-x" src="assets/cross.svg" alt="" />
+            </div>
+          </div>
+          <div class="sb-swap">
+            <img src="assets/swap.svg" alt="" />
+          </div>
+          <div class="sb-field sb-field--to"><span>To?</span></div>
+          <div class="sb-field sb-field--date"><span>Departure - Return</span></div>
+          <div class="sb-field sb-field--pax"><span>1 adult, Economy</span></div>
+          <button class="sb-search" type="button">
+            <img src="assets/search.svg" alt="" />
+          </button>
+        </div>
+          </section>
+
+          <section class="deals">
+        <div class="deals-header">
+          <h2 class="deals-title">Travel deals under $183</h2>
+          <a class="explore" href="#">
+            <span>Explore more</span>
+            <img src="assets/chevron-right.svg" alt="" />
+          </a>
+        </div>
+        <div class="deals-body">
+          <div class="deals-cards">
+            <div class="deal-card">
+              <div class="card-img"><img src="assets/melbourne.jpg" alt="" /></div>
+              <div class="card-city">Melbourne</div>
+              <div class="card-meta">1h 35m, direct</div>
+              <div class="card-dates">Sat 14/2 ▸ Tue 17/2</div>
+              <div class="card-price">from $130</div>
+            </div>
+            <div class="deal-card">
+              <div class="card-img"><img src="assets/coolangatta.jpg" alt="" /></div>
+              <div class="card-city">Coolangatta</div>
+              <div class="card-meta">1h 35m, direct</div>
+              <div class="card-dates">Sat 7/2 ▸ Wed 11/2</div>
+              <div class="card-price">from $138</div>
+            </div>
+            <div class="deal-card">
+              <div class="card-img"><img src="assets/maroochydore.jpg" alt="" /></div>
+              <div class="card-city">Maroochydore</div>
+              <div class="card-meta">1h 40m, direct</div>
+              <div class="card-dates">Sat 21/2 ▸ Sat 28/2</div>
+              <div class="card-price">from $138</div>
+            </div>
+            <div class="deal-card">
+              <div class="card-img"><img src="assets/launceston.jpg" alt="" /></div>
+              <div class="card-city">Launceston</div>
+              <div class="card-meta">1h 45m, direct</div>
+              <div class="card-dates">Sat 7/2 ▸ Wed 11/2</div>
+              <div class="card-price">from $153</div>
+            </div>
+          </div>
+          <div class="deals-nav">
+            <button class="nav-btn" type="button">
+              <img src="assets/navigation-chevron-left.svg" alt="" />
+            </button>
+            <button class="nav-btn nav-btn--active" type="button">
+              <img src="assets/navigation-chevron-right.svg" alt="" />
+            </button>
+          </div>
+        </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+/* Variables and site chrome */
+:root {
+    --bg: #eef0f4;
+    --surface: #ffffff;
+    --border: #d4d8e0;
+    --text: #1c1f26;
+    --muted: #5a6170;
+    --accent: #2d6cdf;
+    --accent-hover: #2257b8;
+    --radius: 8px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main[role="main"] {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 16px 18px 32px;
+}
+
+.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.site-footer {
+    border-top: 1px solid var(--border);
+    padding: 12px 18px;
+    background: var(--surface);
+    margin-top: auto;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}

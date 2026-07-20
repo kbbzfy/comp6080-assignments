@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing – Task 3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header-nav">
+        <a class="header-link" href="#">Product</a>
+        <a class="header-link" href="#">Pricing</a>
+        <a class="header-link" href="#">Contact</a>
+      </nav>
+      <div class="header-right">
+        <a class="header-link" href="#">Log in</a>
+        <button class="btn-signup" type="button">Sign up</button>
+        <button class="menu-btn" type="button" aria-label="Menu">
+          <img src="assets/menu.svg" alt="" />
+        </button>
+      </div>
+    </header>
+    <main class="main">
+      <h1 class="pricing-title">Pricing</h1>
+      <p class="pricing-subtitle">
+        Upgrade to enable unlimited issues, enhanced<br />
+        security controls, and additional features.
+      </p>
+      <div class="plans">
+        <section class="plan-card">
+          <h2 class="plan-name">Free</h2>
+          <p class="plan-price">$0</p>
+          <div class="plan-divider"></div>
+          <p class="plan-desc">Free for everyone</p>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li><img src="assets/tick-cricle.svg" alt="" /> Unlimited members</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> 2 teams</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> 250 issues</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Slack and GitHub</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> AI agents</li>
+          </ul>
+          <button class="btn-get-started" type="button">Get started</button>
+        </section>
+        <section class="plan-card">
+          <h2 class="plan-name">Basic</h2>
+          <p class="plan-price">US$10 per user/month</p>
+          <div class="plan-divider"></div>
+          <div class="plan-billing">
+            <div class="toggle" role="switch" aria-checked="true"><span class="toggle-knob"></span></div>
+            <span class="billing-label">Billed yearly</span>
+          </div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li><img src="assets/tick-cricle.svg" alt="" /> All Free features +</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> 5 teams</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Unlimited issues</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Unlimited file uploads</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Admin roles</li>
+          </ul>
+          <button class="btn-get-started" type="button">Get started</button>
+        </section>
+        <section class="plan-card plan-card--business">
+          <h2 class="plan-name">Business</h2>
+          <p class="plan-price">US$16 per user/month</p>
+          <div class="plan-divider"></div>
+          <div class="plan-billing">
+            <div class="toggle" role="switch" aria-checked="true"><span class="toggle-knob"></span></div>
+            <span class="billing-label">Billed yearly</span>
+          </div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li><img src="assets/tick-cricle.svg" alt="" /> All Basic features +</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Unlimited teams</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Private teams and guests</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Triage Intelligence</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Advanced Asks</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Issue SLAs</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Zendesk and Intercom integrations</li>
+          </ul>
+          <button class="btn-get-started" type="button">Get started</button>
+          <p class="plan-contact">or <a href="#">contact sales</a></p>
+        </section>
+        <section class="plan-card plan-card--enterprise">
+          <h2 class="plan-name">Enterprise</h2>
+          <p class="plan-desc">Contact us</p>
+          <div class="plan-divider"></div>
+          <p class="plan-desc">Annual billing only</p>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li><img src="assets/tick-cricle.svg" alt="" /> All Business features +</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Sub-initiatives</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Advanced Asks</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Dashboards</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> SAML and SCIM</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Advanced security</li>
+            <li><img src="assets/tick-cricle.svg" alt="" /> Migration and onboarding support</li>
+          </ul>
+          <button class="btn-get-started" type="button">Request trial</button>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
